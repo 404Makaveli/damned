@@ -1,0 +1,63 @@
+site_name: D4MN3D
+site_description: Cliente HTTP en Python con huella de navegador real
+site_url: https://404Makaveli.github.io/damned/
+repo_url: https://github.com/404Makaveli/damned
+repo_name: 404Makaveli/damned
+edit_uri: edit/master/docs/
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: es
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  font: false
+  palette:
+    - scheme: slate
+      primary: black
+      accent: red
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+nav:
+  - Introducción: index.md
+  - Instalación: instalacion.md
+  - Inicio rápido: inicio-rapido.md
+  - Guías:
+      - Sesiones y peticiones: guias/sesiones.md
+      - Perfiles: guias/perfiles.md
+      - Cabeceras: guias/cabeceras.md
+      - Cookies: guias/cookies.md
+      - Redirecciones: guias/redirecciones.md
+      - WebSockets: guias/websockets.md
+      - HTTP/3: guias/http3.md
+      - TLS, reanudación y ECH: guias/tls.md
+      - Proxies: guias/proxies.md
+      - Diagnóstico: guias/diagnostico.md
+  - Referencia:
+      - Session: referencia/session.md
+      - AsyncSession: referencia/async.md
+      - Response: referencia/response.md
+      - WebSocket: referencia/websocket.md
+      - damned.requests: referencia/modulo.md
+      - Excepciones: referencia/excepciones.md
+  - Límites: limites.md
+  - Desarrollo: desarrollo.md

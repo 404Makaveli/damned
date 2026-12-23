@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Pirata+One&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+:root,
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #000000;
+  --md-default-fg-color: #d6d6d6;
+  --md-default-fg-color--light: #9a9a9a;
+  --md-default-fg-color--lighter: #6b6b6b;
+
+  --md-primary-fg-color: #000000;
+  --md-primary-bg-color: #ffffff;
+
+  --md-accent-fg-color: #c81e2d;
+  --md-accent-fg-color--transparent: rgba(200, 30, 45, 0.15);
+
+  --md-typeset-a-color: #c81e2d;
+
+  --md-code-bg-color: #0d0d0d;
+  --md-code-fg-color: #d6d6d6;
+
+  --md-footer-bg-color: #030303;
+  --md-footer-bg-color--dark: #000000;
+}
+
+body {
+  font-family: "JetBrains Mono", monospace;
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.03) 1px, transparent 1px) 0 0/14px 14px,
+    #000000;
+}
+
+.md-typeset,
+.md-nav,
+.md-header,
+.md-search,
+.md-footer {
+  font-family: "JetBrains Mono", monospace;
+}
+
+.md-header,
+.md-tabs,
+.md-sidebar,
+.md-footer-meta {
+  background-color: #030303;
+}
+
+.md-header__title,
+.md-nav__title {
+  font-family: "Pirata One", cursive;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: #ffffff;
+  border-left: 2px solid var(--md-accent-fg-color);
+  padding-left: 0.6em;
+  margin-left: -0.6em;
+}
+
+.md-typeset h1 {
+  font-family: "Pirata One", cursive;
+  font-weight: 400;
+  font-size: 2.6rem;
+  color: #ffffff;
+  text-shadow: 0 0 22px rgba(200, 30, 45, 0.35);
+}
+
+.md-typeset h2 {
+  font-family: "Pirata One", cursive;
+  font-weight: 400;
+  font-size: 1.8rem;
+  color: #eaeaea;
+}
+
+.md-typeset hr {
+  border-top: 2px dashed var(--md-accent-fg-color);
+  opacity: 0.45;
+}
+
+.md-typeset code,
+.md-typeset pre {
+  font-family: "JetBrains Mono", monospace;
+  background-color: #0d0d0d;
+  border: 1px solid #2a2a2a;
+}
+
+.md-typeset pre > code {
+  border: none;
+}
+
+.md-typeset .highlight pre {
+  border-left: 3px solid var(--md-accent-fg-color);
+}
+
+.md-typeset a {
+  text-decoration: none;
+  border-bottom: 1px solid #4a1414;
+}
+
+.md-typeset a:hover {
+  color: #ff3b3b;
+}
+
+.md-search__input {
+  background-color: #0d0d0d;
+}

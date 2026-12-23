@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "profile": "safari_27_2",
+  "source": "https://tls.peet.ws/api/all",
+  "generated_at": "2026-12-15T20:35:44Z",
+  "http_version": "h2",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+  "tls": {
+    "ja3": "771,4866-4867-4865-49196-49195-52393-49200-49199-52392-49162-49161-49172-49171-157-156-53-47-49160-49170-10,0-23-65281-10-11-16-5-13-18-51-45-43-27,4588-29-23-24-25,0",
+    "ja3_hash": "ecdf4f49dd59effc439639da29186671",
+    "ja4": "t13d2013h2_a09f3c656075_7f0f34a4126d",
+    "ja4_r": "t13d2013h2_000a,002f,0035,009c,009d,1301,1302,1303,c008,c009,c00a,c012,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,002b,002d,0033,ff01_0403,0804,0401,0503,0805,0805,0501,0806,0601,0201",
+    "peetprint_hash": "62b834de729e78a9f0ebd1dd099314a7",
+    "tls_version": "TLS 1.3",
+    "tls_version_record": "771",
+    "tls_version_negotiated": "772",
+    "alpn": [
+      "h2",
+      "http/1.1"
+    ],
+    "ciphers": [
+      "TLS_GREASE (0x8A8A)",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256",
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+      "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+      "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_RSA_WITH_AES_256_CBC_SHA",
+      "TLS_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA",
+      "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA",
+      "TLS_RSA_WITH_3DES_EDE_CBC_SHA"
+    ],
+    "extensions": [
+      "TLS_GREASE (0x7a7a)",
+      "server_name (0)",
+      "extended_master_secret (23)",
+      "extensionRenegotiationInfo (boringssl) (65281)",
+      "supported_groups (10)",
+      "ec_point_formats (11)",
+      "application_layer_protocol_negotiation (16)",
+      "status_request (5)",
+      "signature_algorithms (13)",
+      "signed_certificate_timestamp (18)",
+      "key_share (51)",
+      "psk_key_exchange_modes (45)",
+      "supported_versions (43)",
+      "compress_certificate (27)",
+      "TLS_GREASE (0xeaea)"
+    ],
+    "extension_ids": [
+      null,
+      0,
+      23,
+      65281,
+      10,
+      11,
+      16,
+      5,
+      13,
+      18,
+      51,
+      45,
+      43,
+      27,
+      null
+    ]
+  },
+  "http2": {
+    "akamai_fingerprint": "2:0;3:100;4:2097152;9:1|10420225|0|m,s,a,p",
+    "akamai_fingerprint_hash": "c52879e43202aeb92740be6e8c86ea96",
+    "frame_order": [
+      "SETTINGS",
+      "WINDOW_UPDATE",
+      "HEADERS"
+    ],
+    "settings": [
+      "ENABLE_PUSH = 0",
+      "MAX_CONCURRENT_STREAMS = 100",
+      "INITIAL_WINDOW_SIZE = 2097152",
+      "NO_RFC7540_PRIORITIES = 1"
+    ],
+    "settings_ids": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        100
+      ],
+      [
+        4,
+        2097152
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "window_update": 10420225,
+    "window_updates": [
+      10420225
+    ],
+    "priority": null,
+    "pseudo_order": [
+      ":method",
+      ":scheme",
+      ":authority",
+      ":path"
+    ],
+    "header_order": [
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-dest",
+      "user-agent",
+      "accept-language",
+      "accept-encoding"
+    ],
+    "headers": [
+      ":method: GET",
+      ":scheme: https",
+      ":authority: tls.peet.ws",
+      ":path: /api/all",
+      "accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "sec-fetch-site: none",
+      "sec-fetch-mode: navigate",
+      "sec-fetch-dest: document",
+      "user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "accept-language: en-US,en;q=0.9",
+      "accept-encoding: gzip, deflate, br"
+    ]
+  }
+}

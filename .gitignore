@@ -1,0 +1,12 @@
+dist/
+*.so
+*.h
+*.dylib
+*.dll
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+site/
+.venv/

@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "damned"
+version = "0.2.0"
+description = "HTTP client with real browser impersonation (TLS, HTTP/2 and header order) via libdamned"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{ name = "404Makaveli" }, { name = "Aimsebas" }]
+keywords = ["http", "tls", "fingerprint", "impersonation", "curl_cffi", "ja3"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/404Makaveli/damned"
+Repository = "https://github.com/404Makaveli/damned"
+Issues = "https://github.com/404Makaveli/damned/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+package-dir = { "" = "." }
+packages = ["damned"]
+# Los archivos .so y de datos se listan explícitamente abajo; activar
+# include-package-data también trataría a _lib/_data como paquetes.
+include-package-data = false
+
+[tool.setuptools.package-data]
+damned = [
+    "_lib/*.so",
+    "_lib/*.dylib",
+    "_lib/*.dll",
+    "_lib/*.pyd",
+    "*.so",
+    "_data/*.gz",
+    "_data/baselines/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

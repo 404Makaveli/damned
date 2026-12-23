@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "profile": "firefox_154",
+  "source": "https://tls.peet.ws/api/all",
+  "generated_at": "2026-12-16T00:02:52Z",
+  "http_version": "h2",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0",
+  "tls": {
+    "ja3": "771,4865-4867-4866-49195-49199-52393-52392-49196-49200-49171-49172-156-157-47-53,0-23-65281-10-11-35-16-5-34-18-51-43-13-45-28-27-65037,4588-29-23-24-25-256-257,0",
+    "ja3_hash": "424f6d9c8b8928c0a0489a4f1a0f3e89",
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,001c,0022,0023,002b,002d,0033,fe0d,ff01_0403,0503,0603,0804,0805,0806,0401,0501,0601,0203,0201",
+    "peetprint_hash": "252fdf300c76f2fc5361d71a55bc85a1",
+    "tls_version": "TLS 1.3",
+    "tls_version_record": "771",
+    "tls_version_negotiated": "772",
+    "alpn": [
+      "h2",
+      "http/1.1"
+    ],
+    "ciphers": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+      "TLS_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_RSA_WITH_AES_256_CBC_SHA"
+    ],
+    "extensions": [
+      "server_name (0)",
+      "extended_master_secret (23)",
+      "extensionRenegotiationInfo (boringssl) (65281)",
+      "supported_groups (10)",
+      "ec_point_formats (11)",
+      "session_ticket (35)",
+      "application_layer_protocol_negotiation (16)",
+      "status_request (5)",
+      "delegated_credentials (34)",
+      "signed_certificate_timestamp (18)",
+      "key_share (51)",
+      "supported_versions (43)",
+      "signature_algorithms (13)",
+      "psk_key_exchange_modes (45)",
+      "record_size_limit (28)",
+      "compress_certificate (27)",
+      "extensionEncryptedClientHello (boringssl) (65037)"
+    ],
+    "extension_ids": [
+      0,
+      23,
+      65281,
+      10,
+      11,
+      35,
+      16,
+      5,
+      34,
+      18,
+      51,
+      43,
+      13,
+      45,
+      28,
+      27,
+      65037
+    ]
+  },
+  "http2": {
+    "akamai_fingerprint": "1:65536;2:0;4:131072;5:16384|12517377|0|m,p,a,s",
+    "akamai_fingerprint_hash": "6ea73faa8fc5aac76bded7bd238f6433",
+    "frame_order": [
+      "SETTINGS",
+      "WINDOW_UPDATE",
+      "HEADERS"
+    ],
+    "settings": [
+      "HEADER_TABLE_SIZE = 65536",
+      "ENABLE_PUSH = 0",
+      "INITIAL_WINDOW_SIZE = 131072",
+      "MAX_FRAME_SIZE = 16384"
+    ],
+    "settings_ids": [
+      [
+        1,
+        65536
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        131072
+      ],
+      [
+        5,
+        16384
+      ]
+    ],
+    "window_update": 12517377,
+    "window_updates": [
+      12517377
+    ],
+    "priority": null,
+    "pseudo_order": [
+      ":method",
+      ":path",
+      ":authority",
+      ":scheme"
+    ],
+    "header_order": [
+      "user-agent",
+      "accept",
+      "accept-language",
+      "accept-encoding",
+      "upgrade-insecure-requests",
+      "sec-fetch-dest",
+      "sec-fetch-mode",
+      "sec-fetch-site",
+      "sec-fetch-user",
+      "priority",
+      "te"
+    ],
+    "headers": [
+      ":method: GET",
+      ":path: /api/all",
+      ":authority: tls.peet.ws",
+      ":scheme: https",
+      "user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0",
+      "accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      "accept-language: en-US,en;q=0.9",
+      "accept-encoding: gzip, deflate, br, zstd",
+      "upgrade-insecure-requests: 1",
+      "sec-fetch-dest: document",
+      "sec-fetch-mode: navigate",
+      "sec-fetch-site: same-origin",
+      "sec-fetch-user: ?1",
+      "priority: u=0, i",
+      "te: trailers"
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "profile": "chrome_155",
+  "source": "https://tls.peet.ws/api/all",
+  "generated_at": "2026-12-16T00:02:53Z",
+  "http_version": "h2",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "tls": {
+    "ja3": "771,4865-4866-4867-49195-49199-49196-49200-52393-52392-49171-49172-156-157-47-53,17613-5-23-16-65037-45-51764-43-18-11-0-13-10-35-27-51-65281,4588-29-23-24,0",
+    "ja3_hash": "60650938b5499c6bb53a96e735f09339",
+    "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
+    "ja4_r": "t13d1517h2_002f,0035,009c,009d,1301,1302,1303,c013,c014,c02b,c02c,c02f,c030,cca8,cca9_0005,000a,000b,000d,0012,0017,001b,0023,002b,002d,0033,44cd,ca34,fe0d,ff01_0904,0905,0906,0403,0804,0401,0503,0805,0501,0806,0601",
+    "peetprint_hash": "fc97c1cdfb1409c9a9326c1b726d1dee",
+    "tls_version": "TLS 1.3",
+    "tls_version_record": "771",
+    "tls_version_negotiated": "772",
+    "alpn": [
+      "h2",
+      "http/1.1"
+    ],
+    "ciphers": [
+      "TLS_GREASE (0xCACA)",
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+      "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+      "TLS_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_RSA_WITH_AES_128_CBC_SHA",
+      "TLS_RSA_WITH_AES_256_CBC_SHA"
+    ],
+    "extensions": [
+      "TLS_GREASE (0xbaba)",
+      "application_settings (17613)",
+      "status_request (5)",
+      "extended_master_secret (23)",
+      "application_layer_protocol_negotiation (16)",
+      "extensionEncryptedClientHello (boringssl) (65037)",
+      "psk_key_exchange_modes (45)",
+      "trust_anchors (51764)",
+      "supported_versions (43)",
+      "signed_certificate_timestamp (18)",
+      "ec_point_formats (11)",
+      "server_name (0)",
+      "signature_algorithms (13)",
+      "supported_groups (10)",
+      "session_ticket (35)",
+      "compress_certificate (27)",
+      "key_share (51)",
+      "extensionRenegotiationInfo (boringssl) (65281)",
+      "TLS_GREASE (0x5a5a)"
+    ],
+    "extension_ids": [
+      null,
+      17613,
+      5,
+      23,
+      16,
+      65037,
+      45,
+      51764,
+      43,
+      18,
+      11,
+      0,
+      13,
+      10,
+      35,
+      27,
+      51,
+      65281,
+      null
+    ]
+  },
+  "http2": {
+    "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
+    "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86",
+    "frame_order": [
+      "SETTINGS",
+      "WINDOW_UPDATE",
+      "HEADERS"
+    ],
+    "settings": [
+      "HEADER_TABLE_SIZE = 65536",
+      "ENABLE_PUSH = 0",
+      "INITIAL_WINDOW_SIZE = 6291456",
+      "MAX_HEADER_LIST_SIZE = 262144"
+    ],
+    "settings_ids": [
+      [
+        1,
+        65536
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        6291456
+      ],
+      [
+        6,
+        262144
+      ]
+    ],
+    "window_update": 15663105,
+    "window_updates": [
+      15663105
+    ],
+    "priority": null,
+    "pseudo_order": [
+      ":method",
+      ":authority",
+      ":scheme",
+      ":path"
+    ],
+    "header_order": [
+      "sec-ch-ua",
+      "sec-ch-ua-mobile",
+      "sec-ch-ua-platform",
+      "upgrade-insecure-requests",
+      "user-agent",
+      "accept",
+      "sec-fetch-site",
+      "sec-fetch-mode",
+      "sec-fetch-user",
+      "sec-fetch-dest",
+      "accept-encoding",
+      "accept-language",
+      "priority",
+      "cache-control"
+    ],
+    "headers": [
+      ":method: GET",
+      ":authority: tls.peet.ws",
+      ":scheme: https",
+      ":path: /api/all",
+      "sec-ch-ua: \"Google Chrome\";v=\"155\", \"Chromium\";v=\"155\", \"Not(A:Brand\";v=\"24\"",
+      "sec-ch-ua-mobile: ?0",
+      "sec-ch-ua-platform: \"Linux\"",
+      "upgrade-insecure-requests: 1",
+      "user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "sec-fetch-site: none",
+      "sec-fetch-mode: navigate",
+      "sec-fetch-user: ?1",
+      "sec-fetch-dest: document",
+      "accept-encoding: gzip, deflate, br, zstd",
+      "accept-language: en-US,en;q=0.9",
+      "priority: u=0, i",
+      "cache-control: max-age=0"
+    ]
+  }
+}
