@@ -46,10 +46,14 @@ nav:
       - Perfiles: guias/perfiles.md
       - Cabeceras: guias/cabeceras.md
       - Cookies: guias/cookies.md
+      - Autenticación avanzada: guias/auth-avanzada.md
       - Redirecciones: guias/redirecciones.md
       - WebSockets: guias/websockets.md
       - HTTP/3: guias/http3.md
       - TLS, reanudación y ECH: guias/tls.md
+      - mTLS, resolve y unix socket: guias/mtls-resolve-unix.md
+      - SSE y caché: guias/sse-y-cache.md
+      - Trailers y timing: guias/trailers-y-timing.md
       - Proxies: guias/proxies.md
       - Diagnóstico: guias/diagnostico.md
   - Referencia:
@@ -60,4 +64,3 @@ nav:
       - damned.requests: referencia/modulo.md
       - Excepciones: referencia/excepciones.md
   - Límites: limites.md
-  - Desarrollo: desarrollo.md
